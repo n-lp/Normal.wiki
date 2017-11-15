@@ -1,9 +1,9 @@
 # Normal
 
-### Synopsis
+### [Synopsis](https://github.com/n-lp/Normal/wiki/Synopsis)
 
-### Script
+### [Script](https://github.com/n-lp/Normal/wiki/Script)
 
-### Shooting Script
+### [Shooting Script](https://github.com/n-lp/Normal/wiki/Shooting-Script)
 
-### Concept Art
+### [Concept Art](https://github.com/n-lp/Normal/wiki/Concept-Art)
