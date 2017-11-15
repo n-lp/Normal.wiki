@@ -1,4 +1,4 @@
-# Normal
+# [Normal](https://github.com/n-lp/Normal/wiki/Home)
 
 #### · [Synopsis](https://github.com/n-lp/Normal/wiki/Synopsis)
 
