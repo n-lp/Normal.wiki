@@ -4,8 +4,8 @@ The so awaited night is here and Stella puts on her fabulous costume, she just l
 
 Later that evening, a few houses later, Stella is standing at a door waiting for the owner of the house to give out the candy. There are others waiting too, but one particular girl, about her age and dressed up as a witch, won’t stop staring at her in a rather confused look. Stella smiles back at her when she realizes, she assumes she likes her costume, after all, it is very realistic and well done. Moments later they are given the sweets and start leaving for the next door, but the girl just keeps looking at Stella as they leave.
 
-Back to their rooms, we can see both girls sleeping, with plenty of candy, sweets, and chocolates all over the place.
-Next morning, the routine is back. There’s class. Both girls get ready for the day. We can see the girl from the night before taking a school bus to go to class, she’s looking out the window, it couldn’t get more boring than this.
-Later we can see Stella with her everyday clothing and hat! She’s on her broom following the magic floating signs to school. It’s potions, again.
+Back to Stella's rooms, we can see her sleeping, with plenty of candy, sweets, and chocolates all over the place.
+Next morning, the routine is back. There’s class. Stella gets ready for the day. We can see a school bus, Stella dashes in front of it flying on her broom, she's late and in a rush. The girl from Halloween night is on that bus and looks out the window finally understanding.
+Stella is wearing everyday clothing and hat! She’s on her broom following the magic floating signs to school. It’s potions, again.
 
 Both girls are so similar, yet each has their own “_normality_”.
