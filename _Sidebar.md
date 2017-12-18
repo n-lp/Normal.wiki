@@ -1,12 +1,15 @@
 # [Normal](https://github.com/n-lp/Normal/wiki/Home)
 
-#### · [Synopsis](https://github.com/n-lp/Normal/wiki/Synopsis)
+#### · [References](https://github.com/n-lp/Normal/wiki/References)
 
-#### · [Script](https://github.com/n-lp/Normal/wiki/Script)
+#### · Story
+  · [Synopsis](https://github.com/n-lp/Normal/wiki/Synopsis)
 
-#### · [Shooting Script](https://github.com/n-lp/Normal/wiki/Shooting-Script)
+  · [Script](https://github.com/n-lp/Normal/wiki/Script)
 
-#### · Concept Art
+  · [Shooting Script](https://github.com/n-lp/Normal/wiki/Shooting-Script)
+
+#### Concept Art
   · [Main character Concept Art](https://github.com/n-lp/Normal/wiki/Main-Character-Concept-Art)
 
   · [Other characters Concept Art](https://github.com/n-lp/Normal/wiki/Other-Characters-Concept-Art)
