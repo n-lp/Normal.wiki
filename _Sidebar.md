@@ -6,4 +6,7 @@
 
 #### · [Shooting Script](https://github.com/n-lp/Normal/wiki/Shooting-Script)
 
-#### · [Concept Art](https://github.com/n-lp/Normal/wiki/Concept-Art)
+#### · Concept Art
+  · [Main character Concept Art](https://github.com/n-lp/Normal/wiki/Main-Character-Concept-Art)
+  · [Other characters Concept Art](https://github.com/n-lp/Normal/wiki/Other-Characters-Concept-Art)
+  · [Backgrounds Concept Art](https://github.com/n-lp/Normal/wiki/Backgrounds-Concept-Art)
